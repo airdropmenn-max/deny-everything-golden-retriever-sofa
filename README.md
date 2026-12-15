@@ -5,7 +5,7 @@
 ![reward](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/airdropmenn-max/deny-everything-golden-retriever-sofa/reward.svg)
 
 Entry for the make.fun bounty
-[Deny Everything: The Golden Retriever Sofa Cushion Contest](https://make.fun/c/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f).
+[Deny Everything: The Golden Retriever Sofa Cushion Contest](https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f).
 
 A golden retriever sits proudly in the middle of a sofa cushion that has
 well and truly exploded — torn cushion halves, escaped springs, stuffing
